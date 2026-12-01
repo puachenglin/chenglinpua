@@ -1,346 +1,778 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chenglin Pua Personal Life | Travel, Conferences and Photo Stories</title>
-    <meta name="description" content="Personal travel and conference photo stories by Chenglin Pua, including Japan, Silicon Valley, Kota Kinabalu, Jiuzhaigou, Datong, Europe, China and Malaysia.">
-    <meta name="keywords" content="Chenglin Pua personal, Chenglin Pua travel, Malaysia, Kota Kinabalu, Japan Kyoto, Silicon Valley, Jiuzhaigou, Datong, Tsinghua student life">
-    <meta name="author" content="Chenglin Pua">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <link rel="canonical" href="https://puachenglin.github.io/chenglinpua/personal/">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Chenglin Pua Personal Life and Travel">
-    <meta property="og:description" content="Travel, conference and personal photo stories from Chenglin Pua.">
-    <meta property="og:url" content="https://puachenglin.github.io/chenglinpua/personal/">
-    <meta property="og:image" content="https://puachenglin.github.io/chenglinpua/media/travel/jzg_me.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Chenglin Pua Personal Life">
-    <meta name="twitter:description" content="Travel and personal photo stories by Chenglin Pua.">
-    <meta name="twitter:image" content="https://puachenglin.github.io/chenglinpua/media/travel/jzg_me.jpg">
-    <link rel="icon" href="https://placehold.co/32x32/1D4ED8/FFFFFF?text=P">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
-
-        :root {
-            --page-ink: #0f172a;
-            --page-muted: #475569;
-            --page-line: rgba(15, 23, 42, 0.1);
-            --page-surface: rgba(255, 255, 255, 0.88);
-            --page-navy: #12395b;
-            --page-blue: #1d4ed8;
-            --page-teal: #0f766e;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            color: var(--page-ink);
-            background:
-                radial-gradient(circle at 10% 0%, rgba(20, 184, 166, 0.14), transparent 28rem),
-                radial-gradient(circle at 88% 8%, rgba(59, 130, 246, 0.14), transparent 30rem),
-                linear-gradient(180deg, #f8fbff 0%, #eef5fb 50%, #f9fbff 100%);
-        }
-
-        .site-header {
-            background: rgba(15, 49, 81, 0.94);
-            backdrop-filter: blur(16px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.18);
-        }
-
-        .nav-link {
-            color: rgba(255, 255, 255, 0.84);
-        }
-
-        .nav-link:hover,
-        .nav-link.active {
-            color: white;
-        }
-
-        .intro-panel,
-        .album-card {
-            border: 1px solid var(--page-line);
-            background: var(--page-surface);
-            box-shadow: 0 18px 44px rgba(15, 23, 42, 0.08);
-            backdrop-filter: blur(12px);
-        }
-
-        .album-card {
-            overflow: hidden;
-        }
-
-        .eyebrow {
-            color: var(--page-teal);
-            letter-spacing: 0.18em;
-        }
-
-        .photo-tile {
-            position: relative;
-            display: block;
-            overflow: hidden;
-            border-radius: 14px;
-            border: 1px solid rgba(255, 255, 255, 0.68);
-            background: #0f172a;
-            box-shadow: 0 14px 28px rgba(15, 23, 42, 0.16);
-            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-        }
-
-        .photo-tile:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 24px 38px rgba(15, 23, 42, 0.24);
-            border-color: rgba(147, 197, 253, 0.85);
-            z-index: 5;
-        }
-
-        .photo-tile img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.35s ease, filter 0.35s ease;
-        }
-
-        .photo-tile:hover img {
-            transform: scale(1.08);
-            filter: saturate(1.05) contrast(1.03);
-        }
-
-        .long-figure {
-            aspect-ratio: auto;
-            background: #ffffff;
-        }
-
-        .long-figure img {
-            display: block;
-            height: auto;
-            object-fit: contain;
-        }
-
-        .photo-square {
-            aspect-ratio: 1 / 1;
-        }
-
-        .album-grid {
-            display: grid;
-            gap: 1rem;
-            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-        }
-
-        .album-number {
-            color: rgba(18, 57, 91, 0.2);
-        }
-
-        @media (max-width: 768px) {
-            .long-figure {
-                aspect-ratio: auto;
-            }
-
-            .album-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-        }
-    </style>
-    <script type="application/ld+json">
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>Personal Life &amp; Travel | Chenglin Pua</title>
+  <meta content="Travel stories and photographs by Chenglin Pua, from Malaysia, China and Japan to Europe and Silicon Valley." name="description"/>
+  <meta content="Chenglin Pua" name="author"/>
+  <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+  <meta content="OEK-KS9XBUCfptdbMEoN1zLP1DVzJAmG7GrEJr6MZkc" name="google-site-verification"/>
+  <meta content="#12395b" name="theme-color"/>
+  <link href="https://puachenglin.github.io/chenglinpua/personal/" rel="canonical"/>
+  <link href="https://puachenglin.github.io/chenglinpua/sitemap.xml" rel="sitemap" type="application/xml"/>
+  <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="../assets/site.css" rel="stylesheet"/>
+  <meta content="website" property="og:type"/>
+  <meta content="Personal Life &amp; Travel | Chenglin Pua" property="og:title"/>
+  <meta content="Travel stories and photographs by Chenglin Pua, from Malaysia, China and Japan to Europe and Silicon Valley." property="og:description"/>
+  <meta content="https://puachenglin.github.io/chenglinpua/personal/" property="og:url"/>
+  <meta content="Chenglin Pua" property="og:site_name"/>
+  <meta content="https://puachenglin.github.io/chenglinpua/media/travel/sabah_8.jpeg" property="og:image"/>
+  <meta content="Personal Life &amp; Travel | Chenglin Pua" property="og:image:alt"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="Personal Life &amp; Travel | Chenglin Pua" name="twitter:title"/>
+  <meta content="Travel stories and photographs by Chenglin Pua, from Malaysia, China and Japan to Europe and Silicon Valley." name="twitter:description"/>
+  <meta content="https://puachenglin.github.io/chenglinpua/media/travel/sabah_8.jpeg" name="twitter:image"/>
+  <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Chenglin Pua Personal Life and Travel",
-      "url": "https://puachenglin.github.io/chenglinpua/personal/",
-      "about": {"@type": "Person", "name": "Chenglin Pua"},
-      "image": [
-        "https://puachenglin.github.io/chenglinpua/media/travel/japan1.jpg",
-        "https://puachenglin.github.io/chenglinpua/media/travel/silicon_long.jpeg",
-        "https://puachenglin.github.io/chenglinpua/media/travel/sabah_8.jpeg",
-        "https://puachenglin.github.io/chenglinpua/media/travel/jiuzhaigou_long.jpg"
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua",
+          "name": "Chenglin Pua",
+          "alternateName": [
+            "Pua Chenglin",
+            "Cheng Lin Pua"
+          ],
+          "url": "https://puachenglin.github.io/chenglinpua/",
+          "image": "https://puachenglin.github.io/chenglinpua/media/travel/me.jpeg",
+          "jobTitle": "PhD Candidate in Materials Science",
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Tsinghua University"
+          },
+          "sameAs": [
+            "https://www.researchgate.net/profile/Pua-Chenglin/",
+            "https://scholar.google.com/citations?user=OSv_Bm4AAAAJ&hl=en",
+            "https://www.youtube.com/@AtomiMuseum/",
+            "https://space.bilibili.com/3493105227533275/",
+            "https://www.linkedin.com/in/leonard-pua-cheng-lin-38139418b/",
+            "https://github.com/puachenglin"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://puachenglin.github.io/chenglinpua/#website",
+          "name": "Chenglin Pua",
+          "url": "https://puachenglin.github.io/chenglinpua/"
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://puachenglin.github.io/chenglinpua/personal/#page",
+          "url": "https://puachenglin.github.io/chenglinpua/personal/",
+          "name": "Personal Life & Travel | Chenglin Pua",
+          "description": "Travel stories and photographs by Chenglin Pua, from Malaysia, China and Japan to Europe and Silicon Valley.",
+          "isPartOf": {
+            "@id": "https://puachenglin.github.io/chenglinpua/#website"
+          },
+          "about": {
+            "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://puachenglin.github.io/chenglinpua/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Personal Life & Travel",
+              "item": "https://puachenglin.github.io/chenglinpua/personal/"
+            }
+          ]
+        }
       ]
     }
-    </script>
+  </script>
+  <script defer="" src="../assets/site.js"></script>
+  <script type="application/ld+json" id="image-data">
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      "@id": "https://puachenglin.github.io/chenglinpua/personal/#images",
+      "url": "https://puachenglin.github.io/chenglinpua/personal/",
+      "name": "Personal Life & Travel | Chenglin Pua",
+      "author": {
+        "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua"
+      },
+      "associatedMedia": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/japan1.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/japan1.jpg.webp",
+          "name": "Yasaka Pagoda glowing at night above the old streets of Higashiyama, Kyoto, Japan",
+          "description": "Yasaka Pagoda glowing at night above the old streets of Higashiyama, Kyoto, Japan"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/jay_chou.png",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/jay_chou.png.webp",
+          "name": "Singer Jay Chou in a black hoodie among a crowd in Japan, June 2025",
+          "description": "Singer Jay Chou in a black hoodie among a crowd in Japan, June 2025"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/tokyo_japan.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/tokyo_japan.jpg.webp",
+          "name": "Chenglin Pua standing on a lantern-lit old-town street at night in Kyoto, Japan",
+          "description": "Chenglin Pua standing on a lantern-lit old-town street at night in Kyoto, Japan"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/silicon_long.jpeg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/silicon_long.jpeg.webp",
+          "name": "Palm trees and a church tower across a sunny campus quad, Silicon Valley, California, USA",
+          "description": "Palm trees and a church tower across a sunny campus quad, Silicon Valley, California, USA"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/silicon_2.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/silicon_2.jpg.webp",
+          "name": "Palm-lined road beside sandstone buildings under a blue sky, Silicon Valley, California, USA",
+          "description": "Palm-lined road beside sandstone buildings under a blue sky, Silicon Valley, California, USA"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/silicon_1.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/silicon_1.jpg.webp",
+          "name": "Chenglin Pua standing in a sandstone arcade facing a mosaic-fronted church, Stanford, Silicon Valley, USA",
+          "description": "Chenglin Pua standing in a sandstone arcade facing a mosaic-fronted church, Stanford, Silicon Valley, USA"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/sabah_8.jpeg",
+          "name": "Mount Kinabalu rising above green hills and a village under a blue sky with cirrus clouds, Sabah, Malaysia",
+          "description": "Mount Kinabalu rising above green hills and a village under a blue sky with cirrus clouds, Sabah, Malaysia"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/sabah_1.jpeg",
+          "name": "Blue sky with stripes of cloud above green hills and Mount Kinabalu, Sabah, Malaysia",
+          "description": "Blue sky with stripes of cloud above green hills and Mount Kinabalu, Sabah, Malaysia"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/sabah_2.jpeg",
+          "name": "Low-angle view of a road with Mount Kinabalu in the distance under a cloudy blue sky, Sabah, Malaysia",
+          "description": "Low-angle view of a road with Mount Kinabalu in the distance under a cloudy blue sky, Sabah, Malaysia"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/sabah_3.jpeg",
+          "name": "Chenglin Pua in front of Mount Kinabalu glowing orange at sunrise, Sabah, Malaysia",
+          "description": "Chenglin Pua in front of Mount Kinabalu glowing orange at sunrise, Sabah, Malaysia"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/sabah_4.jpeg",
+          "name": "Mount Kinabalu summit glowing orange at golden hour above pine trees, Sabah, Malaysia",
+          "description": "Mount Kinabalu summit glowing orange at golden hour above pine trees, Sabah, Malaysia"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/sabah_5.jpeg",
+          "name": "Wispy clouds over the sea and small islands off Kota Kinabalu, Sabah, Malaysia",
+          "description": "Wispy clouds over the sea and small islands off Kota Kinabalu, Sabah, Malaysia"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/sabah_6.jpeg",
+          "name": "Chenglin Pua driving a car along a mountain road in Sabah, Malaysia",
+          "description": "Chenglin Pua driving a car along a mountain road in Sabah, Malaysia"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/sabah_7.jpeg",
+          "name": "Car dashboard with Mount Kinabalu and forested hills seen through the windshield, Sabah, Malaysia",
+          "description": "Car dashboard with Mount Kinabalu and forested hills seen through the windshield, Sabah, Malaysia"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/sabah_9.jpeg",
+          "name": "Crowd watching the sun set over the sea from a beach in Kota Kinabalu, Sabah, Malaysia",
+          "description": "Crowd watching the sun set over the sea from a beach in Kota Kinabalu, Sabah, Malaysia"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/sabah_10.jpeg",
+          "name": "Chenglin Pua posing with a large golden bun-shaped prop under a flower arch, Sabah, Malaysia",
+          "description": "Chenglin Pua posing with a large golden bun-shaped prop under a flower arch, Sabah, Malaysia"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/sabah_11.jpeg",
+          "name": "Chenglin Pua between two red horse cutouts at the Desa Dairy Farm sign, Sabah, Malaysia",
+          "description": "Chenglin Pua between two red horse cutouts at the Desa Dairy Farm sign, Sabah, Malaysia"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/jiuzhaigou_long.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/jiuzhaigou_long.jpg.webp",
+          "name": "Turquoise lake beneath snow-dusted mountains at Jiuzhaigou Valley, Sichuan, China",
+          "description": "Turquoise lake beneath snow-dusted mountains at Jiuzhaigou Valley, Sichuan, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/jzg_me.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/jzg_me.jpg.webp",
+          "name": "Chenglin Pua in a grey beanie beside a turquoise lake at Jiuzhaigou, Sichuan, China",
+          "description": "Chenglin Pua in a grey beanie beside a turquoise lake at Jiuzhaigou, Sichuan, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/jzg_1.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/jzg_1.jpg.webp",
+          "name": "Forested mountain mirrored in a still blue lake at Jiuzhaigou, Sichuan, China",
+          "description": "Forested mountain mirrored in a still blue lake at Jiuzhaigou, Sichuan, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/jzg_2.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/jzg_2.jpg.webp",
+          "name": "Sun flare over a mountain reflected in a clear turquoise lake at Jiuzhaigou, Sichuan, China",
+          "description": "Sun flare over a mountain reflected in a clear turquoise lake at Jiuzhaigou, Sichuan, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/jzg_3.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/jzg_3.jpg.webp",
+          "name": "Frozen waterfalls streaming over a rock wall in winter at Jiuzhaigou, Sichuan, China",
+          "description": "Frozen waterfalls streaming over a rock wall in winter at Jiuzhaigou, Sichuan, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/jzg_4.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/jzg_4.jpg.webp",
+          "name": "Dark blue lake reflecting forested mountain slopes at Jiuzhaigou, Sichuan, China",
+          "description": "Dark blue lake reflecting forested mountain slopes at Jiuzhaigou, Sichuan, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/datong_long.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/datong_long.jpg.webp",
+          "name": "Traditional multi-eaved wooden temple pavilion beside flowering lilac bushes, Datong, China",
+          "description": "Traditional multi-eaved wooden temple pavilion beside flowering lilac bushes, Datong, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/datong_me1.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/datong_me1.jpg.webp",
+          "name": "Chenglin Pua walking past a giant ink character painted on an old brick wall, Datong, China",
+          "description": "Chenglin Pua walking past a giant ink character painted on an old brick wall, Datong, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/datong_me2.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/datong_me2.jpg.webp",
+          "name": "Chenglin Pua crouching in front of a giant calligraphy character on a brick wall, Datong, China",
+          "description": "Chenglin Pua crouching in front of a giant calligraphy character on a brick wall, Datong, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/spain_long.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/spain_long.jpg.webp",
+          "name": "Giant spider sculpture Maman beside the red bridge near the Guggenheim Museum, Bilbao, Spain",
+          "description": "Giant spider sculpture Maman beside the red bridge near the Guggenheim Museum, Bilbao, Spain"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/paris_me.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/paris_me.jpg.webp",
+          "name": "Chenglin Pua in front of the Arc de Triomphe, Paris, France",
+          "description": "Chenglin Pua in front of the Arc de Triomphe, Paris, France"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/netherland_me.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/netherland_me.jpg.webp",
+          "name": "Chenglin Pua with a bicycle beside a canal in Amsterdam, the Netherlands",
+          "description": "Chenglin Pua with a bicycle beside a canal in Amsterdam, the Netherlands"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/italy_long.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/italy_long.jpg.webp",
+          "name": "Pine trees and a riverside promenade near an old stone bridge in Italy",
+          "description": "Pine trees and a riverside promenade near an old stone bridge in Italy"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/verona.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/verona.jpg.webp",
+          "name": "Statue of an armoured knight with a plumed helmet against a blue sky, Verona, Italy",
+          "description": "Statue of an armoured knight with a plumed helmet against a blue sky, Verona, Italy"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/italy_me.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/italy_me.jpg.webp",
+          "name": "Chenglin Pua in sunglasses sitting by a canal lined with colourful buildings in Italy",
+          "description": "Chenglin Pua in sunglasses sitting by a canal lined with colourful buildings in Italy"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/italy_pentagon.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/italy_pentagon.jpg.webp",
+          "name": "Coffered concrete dome and oculus of the Pantheon, Rome, Italy",
+          "description": "Coffered concrete dome and oculus of the Pantheon, Rome, Italy"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/xian_long.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/xian_long.jpg.webp",
+          "name": "Rows of Terracotta Army warriors in the excavation pit, Xi’an, China",
+          "description": "Rows of Terracotta Army warriors in the excavation pit, Xi’an, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/xian_1.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/xian_1.jpg.webp",
+          "name": "Chenglin Pua in a red scarf standing in a stone gateway with two arches, China",
+          "description": "Chenglin Pua in a red scarf standing in a stone gateway with two arches, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/xian_2.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/xian_2.jpg.webp",
+          "name": "Chenglin Pua at the red entrance gate of White Horse Temple, Luoyang, China",
+          "description": "Chenglin Pua at the red entrance gate of White Horse Temple, Luoyang, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_long.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/zhangjiajie_long.jpg.webp",
+          "name": "Misty valley of sandstone pillars under a clear blue sky, Zhangjiajie, Hunan, China",
+          "description": "Misty valley of sandstone pillars under a clear blue sky, Zhangjiajie, Hunan, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_1.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/zhangjiajie_1.jpg.webp",
+          "name": "Chenglin Pua at a railing above sandstone pillars and forested cliffs, Zhangjiajie, China",
+          "description": "Chenglin Pua at a railing above sandstone pillars and forested cliffs, Zhangjiajie, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_2.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/zhangjiajie_2.jpg.webp",
+          "name": "Backlit sandstone peaks above a rocky stream, Zhangjiajie, China",
+          "description": "Backlit sandstone peaks above a rocky stream, Zhangjiajie, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_3.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/zhangjiajie_3.jpg.webp",
+          "name": "Pagoda on a forested ridge above misty mountains, Zhangjiajie, China",
+          "description": "Pagoda on a forested ridge above misty mountains, Zhangjiajie, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_4.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/zhangjiajie_4.jpg.webp",
+          "name": "Sandstone pillars framed by a pine branch in hazy light, Zhangjiajie, China",
+          "description": "Sandstone pillars framed by a pine branch in hazy light, Zhangjiajie, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_5.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/zhangjiajie_5.jpg.webp",
+          "name": "Sunlit sandstone pillars rising above green forest, Zhangjiajie, China",
+          "description": "Sunlit sandstone pillars rising above green forest, Zhangjiajie, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/yn_1.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/yn_1.jpg.webp",
+          "name": "Grey limestone pinnacles under white clouds in the Stone Forest, Yunnan, China",
+          "description": "Grey limestone pinnacles under white clouds in the Stone Forest, Yunnan, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/yn_2.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/yn_2.jpg.webp",
+          "name": "Stone Forest karst landscape of jagged limestone with autumn trees, Yunnan, China",
+          "description": "Stone Forest karst landscape of jagged limestone with autumn trees, Yunnan, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/uk_stone_long.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/uk_stone_long.jpg.webp",
+          "name": "Stonehenge standing stones on grassland under a blue sky, England, UK",
+          "description": "Stonehenge standing stones on grassland under a blue sky, England, UK"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/uk_big_ben.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/uk_big_ben.jpg.webp",
+          "name": "Big Ben clock tower and street lamp against a deep blue sky, London, UK",
+          "description": "Big Ben clock tower and street lamp against a deep blue sky, London, UK"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/uk_me.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/uk_me.jpg.webp",
+          "name": "Chenglin Pua making a peace sign inside an observation capsule high above London, UK",
+          "description": "Chenglin Pua making a peace sign inside an observation capsule high above London, UK"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/chaozhou_long.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/chaozhou_long.jpg.webp",
+          "name": "Red-columned traditional hall entrance with a tiled roof, Chaozhou, Guangdong, China",
+          "description": "Red-columned traditional hall entrance with a tiled roof, Chaozhou, Guangdong, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/chaozhou_1.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/chaozhou_1.jpg.webp",
+          "name": "Giant banyan tree with tangled aerial roots, Chaozhou, Guangdong, China",
+          "description": "Giant banyan tree with tangled aerial roots, Chaozhou, Guangdong, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/chaozhou_2.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/chaozhou_2.jpg.webp",
+          "name": "Opulent European-style sitting room with gilded furniture and an oil painting, Chaozhou, China",
+          "description": "Opulent European-style sitting room with gilded furniture and an oil painting, Chaozhou, China"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://puachenglin.github.io/chenglinpua/media/travel/chaozhou_3.jpg",
+          "thumbnailUrl": "https://puachenglin.github.io/chenglinpua/assets/previews/travel/chaozhou_3.jpg.webp",
+          "name": "Chenglin Pua seated beneath a painted tiger screen in a traditional hall, Chaozhou, China",
+          "description": "Chenglin Pua seated beneath a painted tiger screen in a traditional hall, Chaozhou, China"
+        }
+      ]
+    }
+  </script>
 </head>
 <body>
-    <header class="site-header sticky top-0 z-50">
-        <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-            <a href="../" class="text-2xl font-extrabold tracking-tight text-white">Chenglin Pua</a>
-            <nav class="hidden items-center gap-6 text-sm font-semibold md:flex" aria-label="Main navigation">
-                <a class="nav-link" href="../">Home</a>
-                <a class="nav-link" href="../research/">Research</a>
-                <a class="nav-link active" href="./">Personal</a>
-                <a class="nav-link" href="../gallery/">Gallery</a>
-                <a class="nav-link" href="../articles/">Articles</a>
-            </nav>
-        </div>
-    </header>
-
-    <main>
-        <section class="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
-            <div class="intro-panel rounded-2xl p-8 sm:p-10 lg:p-12">
-                <p class="eyebrow mb-4 text-sm font-bold uppercase">Personal Life</p>
-                <h1 class="max-w-4xl text-4xl font-black tracking-tight text-slate-950 sm:text-6xl">Personal Life & Travels</h1>
-                <p class="mt-5 max-w-4xl text-lg leading-8 text-slate-700">
-                    Welcome to my personal life and travel photo album! This page features photos from my business trips and conference journeys. Just to be clear, I am not from a rich family, most of the expenses are sponsored or reimbursed. Enjoy!
-                </p>
-            </div>
-        </section>
-
-        <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-            <div id="album-list" class="space-y-10"></div>
-        </section>
-    </main>
-
-    <footer class="bg-[#12395b] py-8 text-white">
-        <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 text-sm sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-            <p>&copy; 2026 Chenglin Pua. Personal photo journal.</p>
-            <a class="font-semibold text-white/90" href="../">Back to home</a>
-        </div>
-    </footer>
-
-    <script>
-        const albums = [
-            {
-                title: 'Japan Kyoto',
-                content: 'It was my first time in Japan (June 2025), and I was incredibly lucky to meet my idol, Jay Chou, while I was there!',
-                figure: '../media/travel/japan1.jpg',
-                images: ['../media/travel/jay_chou.png', '../media/travel/tokyo_japan.jpg']
-            },
-            {
-                title: 'USA Silicon Valley',
-                content: 'Photos from my trip to Silicon Valley, USA, during November 2024, invited by Stanford University.',
-                figure: '../media/travel/silicon_long.jpeg',
-                images: ['../media/travel/silicon_2.jpg', '../media/travel/silicon_1.jpg']
-            },
-            {
-                title: 'Malaysia Kota Kinabalu',
-                content: 'Photos from my trip to Malaysia Kota Kinabalu, during January 2026, sharing the beauty of my motherland!',
-                figure: '../media/travel/sabah_8.jpeg',
-                images: [
-                    '../media/travel/sabah_1.jpeg', '../media/travel/sabah_2.jpeg', '../media/travel/sabah_3.jpeg',
-                    '../media/travel/sabah_4.jpeg', '../media/travel/sabah_5.jpeg', '../media/travel/sabah_6.jpeg',
-                    '../media/travel/sabah_7.jpeg', '../media/travel/sabah_9.jpeg', '../media/travel/sabah_10.jpeg',
-                    '../media/travel/sabah_11.jpeg'
-                ]
-            },
-            {
-                title: 'China Jiuzhaigou',
-                content: 'Photos from my trip to China Jiuzhaigou, during December 2024, really a beautiful amazing place!',
-                figure: '../media/travel/jiuzhaigou_long.jpg',
-                images: ['../media/travel/jzg_me.jpg', '../media/travel/jzg_1.jpg', '../media/travel/jzg_2.jpg', '../media/travel/jzg_3.jpg', '../media/travel/jzg_4.jpg']
-            },
-            {
-                title: 'China Datong',
-                content: 'Photos from my trip to Datong China, during May 2025, a city with thousand years temple',
-                figure: '../media/travel/datong_long.jpg',
-                images: ['../media/travel/datong_me1.jpg', '../media/travel/datong_me2.jpg']
-            },
-            {
-                title: 'Spain Bilbao, Paris and Amsterdam',
-                content: 'Photos from my trip to Spain, during March 2024, for conference (transfer in Paris and Amsterdam).',
-                figure: '../media/travel/spain_long.jpg',
-                images: ['../media/travel/paris_me.jpg', '../media/travel/netherland_me.jpg']
-            },
-            {
-                title: 'Italy Milan, Venice, Verona, Rome',
-                content: 'Photos from my trip to Italy, during July 2023, two week business trip.',
-                figure: '../media/travel/italy_long.jpg',
-                images: ['../media/travel/verona.jpg', '../media/travel/italy_me.jpg', '../media/travel/italy_pentagon.jpg']
-            },
-            {
-                title: 'China Xian, Luoyang',
-                content: 'Photos from my trip to China Xian, Luoyang, during December 2023. Didnt take much photo, unfortunately, I was sick during my travel.',
-                figure: '../media/travel/xian_long.jpg',
-                images: ['../media/travel/xian_1.jpg', '../media/travel/xian_2.jpg']
-            },
-            {
-                title: 'China Zhangjiajie',
-                content: 'Photos from my trip to China Zhangjiajie, during December 2022 till January 2023.',
-                figure: '../media/travel/zhangjiajie_long.jpg',
-                images: [
-                    '../media/travel/zhangjiajie_1.jpg', '../media/travel/zhangjiajie_2.jpg',
-                    '../media/travel/zhangjiajie_3.jpg', '../media/travel/zhangjiajie_4.jpg',
-                    '../media/travel/zhangjiajie_5.jpg'
-                ]
-            },
-            {
-                title: 'China Yunnan',
-                content: 'Photos from my trip to China, Yunnan province, during December 2023.',
-                figure: '../media/travel/yn_1.jpg',
-                images: ['../media/travel/yn_2.jpg']
-            },
-            {
-                title: 'UK London',
-                content: 'Photos from my trip to London , UK, during July 2022, one week business trip.',
-                figure: '../media/travel/uk_stone_long.jpg',
-                images: ['../media/travel/uk_big_ben.jpg', '../media/travel/uk_me.jpg']
-            },
-            {
-                title: 'Germany Frankfurt, Aachen',
-                content: 'Photos from my trip to China Zhangjiajie, during January 2020 (fortunately, before lockdown), and it was my first time to Europe!.',
-                figure: '../media/travel/uk_stone_long.jpg',
-                images: ['../media/travel/uk_big_ben.jpg', '../media/travel/uk_me.jpg']
-            },
-            {
-                title: 'China Chaozhou',
-                content: 'Photos from my trip to China Chaozhou, during March 2025.',
-                figure: '../media/travel/chaozhou_long.jpg',
-                images: ['../media/travel/chaozhou_1.jpg', '../media/travel/chaozhou_2.jpg', '../media/travel/chaozhou_3.jpg']
-            },
-            {
-                title: 'Beijing and Everyday Places',
-                content: 'Small ordinary scenes around life and study, including places near Beijing and Tsinghua days.',
-                figure: '../media/travel/yiheyuan.jpeg',
-                images: ['../media/travel/me.jpeg']
-            }
-        ];
-
-        function escapeHtml(text) {
-            return String(text)
-                .replace(/&/g, '&amp;')
-                .replace(/</g, '&lt;')
-                .replace(/>/g, '&gt;')
-                .replace(/"/g, '&quot;')
-                .replace(/'/g, '&#39;');
-        }
-
-        function buildViewerUrl(src, title) {
-            const url = new URL('../gallery/viewer.html', window.location.href);
-            url.searchParams.set('src', src);
-            url.searchParams.set('title', title);
-            return url.toString();
-        }
-
-        function imageTile(src, title, className, eager) {
-            return `
-                <a class="photo-tile ${className}" href="${buildViewerUrl(src, title)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHtml(title)}">
-                    <img src="${src}" alt="${escapeHtml(title)}" loading="${eager ? 'eager' : 'lazy'}">
-                </a>
-            `;
-        }
-
-        function renderAlbums() {
-            const container = document.getElementById('album-list');
-            container.innerHTML = albums.map((album, index) => {
-                const title = album.title;
-                const imageGrid = album.images.map((src, imageIndex) =>
-                    imageTile(src, `${title} photo ${imageIndex + 1}`, 'photo-square', index === 0 && imageIndex < 2)
-                ).join('');
-
-                return `
-                    <article class="album-card rounded-2xl p-6 sm:p-8 lg:p-10">
-                        <div class="mb-6 flex items-start justify-between gap-6">
-                            <h2 class="text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">${escapeHtml(title)}</h2>
-                            <span class="album-number text-5xl font-black">${String(index + 1).padStart(2, '0')}</span>
-                        </div>
-                        ${imageTile(album.figure, `${title} long figure`, 'long-figure mb-6', index === 0)}
-                        <p class="mb-6 max-w-5xl text-lg leading-8 text-slate-700">${escapeHtml(album.content)}</p>
-                        <div class="album-grid">${imageGrid}</div>
-                    </article>
-                `;
-            }).join('');
-        }
-
-        renderAlbums();
-    </script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../"><span aria-hidden="true" class="brand-mark">CP</span> Chenglin Pua</a>
+      <button aria-controls="site-nav" aria-expanded="false" class="menu-toggle" type="button">Menu</button>
+      <nav aria-label="Main navigation" id="site-nav">
+        <a href="../">Home</a>
+        <a href="../research/">Research</a>
+        <a aria-current="page" href="../personal/">Personal</a>
+        <a href="../gallery/">Gallery</a>
+        <a href="../articles/">Articles</a>
+      </nav>
+    </div>
+  </header>
+  <!-- MAIN -->
+  <main class="container" id="main">
+    <!-- SECTION: Page title -->
+    <section class="page-intro">
+      <p class="eyebrow">Personal life</p>
+      <h1>A world worth exploring.</h1>
+      <p class="lead">Travel, small discoveries, and moments beyond the microscope. These are some of the places and people that have stayed with me.</p>
+    </section>
+    <!-- JUMP LINKS: add a new line here whenever you add an album below (href = the album section id) -->
+    <nav class="tag-list album-jump" aria-label="Jump to album">
+      <a href="#japan-kyoto">Japan Kyoto</a>
+      <a href="#usa-silicon-valley">USA Silicon Valley</a>
+      <a href="#malaysia-kota-kinabalu">Malaysia Kota Kinabalu</a>
+      <a href="#china-jiuzhaigou">China Jiuzhaigou</a>
+      <a href="#china-datong">China Datong</a>
+      <a href="#spain-bilbao-paris-and-amsterdam">Spain Bilbao, Paris and Amsterdam</a>
+      <a href="#italy-milan-venice-verona-rome">Italy Milan, Venice, Verona, Rome</a>
+      <a href="#china-xian-luoyang">China Xian, Luoyang</a>
+      <a href="#china-zhangjiajie">China Zhangjiajie</a>
+      <a href="#china-yunnan">China Yunnan</a>
+      <a href="#uk-london">UK London</a>
+      <a href="#germany-frankfurt-aachen">Germany Frankfurt, Aachen</a>
+      <a href="#china-chaozhou">China Chaozhou</a>
+    </nav>
+    <!-- SECTION: japan-kyoto -->
+    <section class="album" id="japan-kyoto">
+      <h2>Japan Kyoto</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Yasaka Pagoda glowing at night above the old streets of Higashiyama, Kyoto, Japan" data-lightbox="" data-show-caption="false" href="../media/travel/japan1.jpg"><img alt="Yasaka Pagoda glowing at night above the old streets of Higashiyama, Kyoto, Japan" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/japan1.jpg.webp" srcset="../assets/previews/travel/japan1.jpg.webp 960w, ../media/travel/japan1.jpg 2560w" width="2560"/></a>
+      </figure>
+      <p>It was my first time in Japan (June 2025), and I was incredibly lucky to meet my idol, Jay Chou, while I was there!</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Singer Jay Chou in a black hoodie among a crowd in Japan, June 2025" data-lightbox="" data-show-caption="false" href="../media/travel/jay_chou.png"><img alt="Singer Jay Chou in a black hoodie among a crowd in Japan, June 2025" decoding="async" height="2211" loading="lazy" sizes="240px" src="../assets/previews/travel/jay_chou.png.webp" srcset="../assets/previews/travel/jay_chou.png.webp 721w, ../media/travel/jay_chou.png 1661w" width="1661"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua standing on a lantern-lit old-town street at night in Kyoto, Japan" data-lightbox="" data-show-caption="false" href="../media/travel/tokyo_japan.jpg"><img alt="Chenglin Pua standing on a lantern-lit old-town street at night in Kyoto, Japan" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/tokyo_japan.jpg.webp" srcset="../assets/previews/travel/tokyo_japan.jpg.webp 720w, ../media/travel/tokyo_japan.jpg 1920w" width="1920"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: usa-silicon-valley -->
+    <section class="album" id="usa-silicon-valley">
+      <h2>USA Silicon Valley</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Palm trees and a church tower across a sunny campus quad, Silicon Valley, California, USA" data-lightbox="" data-show-caption="false" href="../media/travel/silicon_long.jpeg"><img alt="Palm trees and a church tower across a sunny campus quad, Silicon Valley, California, USA" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/silicon_long.jpeg.webp" srcset="../assets/previews/travel/silicon_long.jpeg.webp 960w, ../media/travel/silicon_long.jpeg 2560w" width="2560"/></a>
+      </figure>
+      <p>Photos from my trip to Silicon Valley, USA, during November 2024, invited by Stanford University.</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Palm-lined road beside sandstone buildings under a blue sky, Silicon Valley, California, USA" data-lightbox="" data-show-caption="false" href="../media/travel/silicon_2.jpg"><img alt="Palm-lined road beside sandstone buildings under a blue sky, Silicon Valley, California, USA" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/silicon_2.jpg.webp" srcset="../assets/previews/travel/silicon_2.jpg.webp 720w, ../media/travel/silicon_2.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua standing in a sandstone arcade facing a mosaic-fronted church, Stanford, Silicon Valley, USA" data-lightbox="" data-show-caption="false" href="../media/travel/silicon_1.jpg"><img alt="Chenglin Pua standing in a sandstone arcade facing a mosaic-fronted church, Stanford, Silicon Valley, USA" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/silicon_1.jpg.webp" srcset="../assets/previews/travel/silicon_1.jpg.webp 720w, ../media/travel/silicon_1.jpg 1920w" width="1920"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: malaysia-kota-kinabalu -->
+    <section class="album" id="malaysia-kota-kinabalu">
+      <h2>Malaysia Kota Kinabalu</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Mount Kinabalu rising above green hills and a village under a blue sky with cirrus clouds, Sabah, Malaysia" data-lightbox="" data-show-caption="false" href="../media/travel/sabah_8.jpeg"><img alt="Mount Kinabalu rising above green hills and a village under a blue sky with cirrus clouds, Sabah, Malaysia" decoding="async" height="810" loading="lazy" src="../media/travel/sabah_8.jpeg" width="1080"/></a>
+      </figure>
+      <p>Photos from my trip to Malaysia Kota Kinabalu, during January 2026, sharing the beauty of my motherland!</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Blue sky with stripes of cloud above green hills and Mount Kinabalu, Sabah, Malaysia" data-lightbox="" data-show-caption="false" href="../media/travel/sabah_1.jpeg"><img alt="Blue sky with stripes of cloud above green hills and Mount Kinabalu, Sabah, Malaysia" decoding="async" height="1080" loading="lazy" src="../media/travel/sabah_1.jpeg" width="810"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Low-angle view of a road with Mount Kinabalu in the distance under a cloudy blue sky, Sabah, Malaysia" data-lightbox="" data-show-caption="false" href="../media/travel/sabah_2.jpeg"><img alt="Low-angle view of a road with Mount Kinabalu in the distance under a cloudy blue sky, Sabah, Malaysia" decoding="async" height="810" loading="lazy" src="../media/travel/sabah_2.jpeg" width="1080"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua in front of Mount Kinabalu glowing orange at sunrise, Sabah, Malaysia" data-lightbox="" data-show-caption="false" href="../media/travel/sabah_3.jpeg"><img alt="Chenglin Pua in front of Mount Kinabalu glowing orange at sunrise, Sabah, Malaysia" decoding="async" height="1080" loading="lazy" src="../media/travel/sabah_3.jpeg" width="810"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Mount Kinabalu summit glowing orange at golden hour above pine trees, Sabah, Malaysia" data-lightbox="" data-show-caption="false" href="../media/travel/sabah_4.jpeg"><img alt="Mount Kinabalu summit glowing orange at golden hour above pine trees, Sabah, Malaysia" decoding="async" height="810" loading="lazy" src="../media/travel/sabah_4.jpeg" width="1080"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Wispy clouds over the sea and small islands off Kota Kinabalu, Sabah, Malaysia" data-lightbox="" data-show-caption="false" href="../media/travel/sabah_5.jpeg"><img alt="Wispy clouds over the sea and small islands off Kota Kinabalu, Sabah, Malaysia" decoding="async" height="810" loading="lazy" src="../media/travel/sabah_5.jpeg" width="1080"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua driving a car along a mountain road in Sabah, Malaysia" data-lightbox="" data-show-caption="false" href="../media/travel/sabah_6.jpeg"><img alt="Chenglin Pua driving a car along a mountain road in Sabah, Malaysia" decoding="async" height="1080" loading="lazy" src="../media/travel/sabah_6.jpeg" width="810"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Car dashboard with Mount Kinabalu and forested hills seen through the windshield, Sabah, Malaysia" data-lightbox="" data-show-caption="false" href="../media/travel/sabah_7.jpeg"><img alt="Car dashboard with Mount Kinabalu and forested hills seen through the windshield, Sabah, Malaysia" decoding="async" height="1080" loading="lazy" src="../media/travel/sabah_7.jpeg" width="810"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Crowd watching the sun set over the sea from a beach in Kota Kinabalu, Sabah, Malaysia" data-lightbox="" data-show-caption="false" href="../media/travel/sabah_9.jpeg"><img alt="Crowd watching the sun set over the sea from a beach in Kota Kinabalu, Sabah, Malaysia" decoding="async" height="810" loading="lazy" src="../media/travel/sabah_9.jpeg" width="1080"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua posing with a large golden bun-shaped prop under a flower arch, Sabah, Malaysia" data-lightbox="" data-show-caption="false" href="../media/travel/sabah_10.jpeg"><img alt="Chenglin Pua posing with a large golden bun-shaped prop under a flower arch, Sabah, Malaysia" decoding="async" height="1080" loading="lazy" src="../media/travel/sabah_10.jpeg" width="810"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua between two red horse cutouts at the Desa Dairy Farm sign, Sabah, Malaysia" data-lightbox="" data-show-caption="false" href="../media/travel/sabah_11.jpeg"><img alt="Chenglin Pua between two red horse cutouts at the Desa Dairy Farm sign, Sabah, Malaysia" decoding="async" height="810" loading="lazy" src="../media/travel/sabah_11.jpeg" width="1080"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: china-jiuzhaigou -->
+    <section class="album" id="china-jiuzhaigou">
+      <h2>China Jiuzhaigou</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Turquoise lake beneath snow-dusted mountains at Jiuzhaigou Valley, Sichuan, China" data-lightbox="" data-show-caption="false" href="../media/travel/jiuzhaigou_long.jpg"><img alt="Turquoise lake beneath snow-dusted mountains at Jiuzhaigou Valley, Sichuan, China" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/jiuzhaigou_long.jpg.webp" srcset="../assets/previews/travel/jiuzhaigou_long.jpg.webp 960w, ../media/travel/jiuzhaigou_long.jpg 2560w" width="2560"/></a>
+      </figure>
+      <p>Photos from my trip to China Jiuzhaigou, during December 2024, really a beautiful amazing place!</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua in a grey beanie beside a turquoise lake at Jiuzhaigou, Sichuan, China" data-lightbox="" data-show-caption="false" href="../media/travel/jzg_me.jpg"><img alt="Chenglin Pua in a grey beanie beside a turquoise lake at Jiuzhaigou, Sichuan, China" decoding="async" height="1920" loading="lazy" sizes="240px" src="../assets/previews/travel/jzg_me.jpg.webp" srcset="../assets/previews/travel/jzg_me.jpg.webp 960w, ../media/travel/jzg_me.jpg 2560w" width="2560"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Forested mountain mirrored in a still blue lake at Jiuzhaigou, Sichuan, China" data-lightbox="" data-show-caption="false" href="../media/travel/jzg_1.jpg"><img alt="Forested mountain mirrored in a still blue lake at Jiuzhaigou, Sichuan, China" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/jzg_1.jpg.webp" srcset="../assets/previews/travel/jzg_1.jpg.webp 720w, ../media/travel/jzg_1.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Sun flare over a mountain reflected in a clear turquoise lake at Jiuzhaigou, Sichuan, China" data-lightbox="" data-show-caption="false" href="../media/travel/jzg_2.jpg"><img alt="Sun flare over a mountain reflected in a clear turquoise lake at Jiuzhaigou, Sichuan, China" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/jzg_2.jpg.webp" srcset="../assets/previews/travel/jzg_2.jpg.webp 720w, ../media/travel/jzg_2.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Frozen waterfalls streaming over a rock wall in winter at Jiuzhaigou, Sichuan, China" data-lightbox="" data-show-caption="false" href="../media/travel/jzg_3.jpg"><img alt="Frozen waterfalls streaming over a rock wall in winter at Jiuzhaigou, Sichuan, China" decoding="async" height="1920" loading="lazy" sizes="240px" src="../assets/previews/travel/jzg_3.jpg.webp" srcset="../assets/previews/travel/jzg_3.jpg.webp 960w, ../media/travel/jzg_3.jpg 2560w" width="2560"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Dark blue lake reflecting forested mountain slopes at Jiuzhaigou, Sichuan, China" data-lightbox="" data-show-caption="false" href="../media/travel/jzg_4.jpg"><img alt="Dark blue lake reflecting forested mountain slopes at Jiuzhaigou, Sichuan, China" decoding="async" height="1920" loading="lazy" sizes="240px" src="../assets/previews/travel/jzg_4.jpg.webp" srcset="../assets/previews/travel/jzg_4.jpg.webp 960w, ../media/travel/jzg_4.jpg 2560w" width="2560"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: china-datong -->
+    <section class="album" id="china-datong">
+      <h2>China Datong</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Traditional multi-eaved wooden temple pavilion beside flowering lilac bushes, Datong, China" data-lightbox="" data-show-caption="false" href="../media/travel/datong_long.jpg"><img alt="Traditional multi-eaved wooden temple pavilion beside flowering lilac bushes, Datong, China" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/datong_long.jpg.webp" srcset="../assets/previews/travel/datong_long.jpg.webp 960w, ../media/travel/datong_long.jpg 2560w" width="2560"/></a>
+      </figure>
+      <p>Photos from my trip to Datong China, during May 2025, a city with thousand years temple</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua walking past a giant ink character painted on an old brick wall, Datong, China" data-lightbox="" data-show-caption="false" href="../media/travel/datong_me1.jpg"><img alt="Chenglin Pua walking past a giant ink character painted on an old brick wall, Datong, China" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/datong_me1.jpg.webp" srcset="../assets/previews/travel/datong_me1.jpg.webp 720w, ../media/travel/datong_me1.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua crouching in front of a giant calligraphy character on a brick wall, Datong, China" data-lightbox="" data-show-caption="false" href="../media/travel/datong_me2.jpg"><img alt="Chenglin Pua crouching in front of a giant calligraphy character on a brick wall, Datong, China" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/datong_me2.jpg.webp" srcset="../assets/previews/travel/datong_me2.jpg.webp 720w, ../media/travel/datong_me2.jpg 1920w" width="1920"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: spain-bilbao-paris-and-amsterdam -->
+    <section class="album" id="spain-bilbao-paris-and-amsterdam">
+      <h2>Spain Bilbao, Paris and Amsterdam</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Giant spider sculpture Maman beside the red bridge near the Guggenheim Museum, Bilbao, Spain" data-lightbox="" data-show-caption="false" href="../media/travel/spain_long.jpg"><img alt="Giant spider sculpture Maman beside the red bridge near the Guggenheim Museum, Bilbao, Spain" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/spain_long.jpg.webp" srcset="../assets/previews/travel/spain_long.jpg.webp 960w, ../media/travel/spain_long.jpg 2560w" width="2560"/></a>
+      </figure>
+      <p>Photos from my trip to Spain, during March 2024, for conference (transfer in Paris and Amsterdam).</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua in front of the Arc de Triomphe, Paris, France" data-lightbox="" data-show-caption="false" href="../media/travel/paris_me.jpg"><img alt="Chenglin Pua in front of the Arc de Triomphe, Paris, France" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/paris_me.jpg.webp" srcset="../assets/previews/travel/paris_me.jpg.webp 720w, ../media/travel/paris_me.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua with a bicycle beside a canal in Amsterdam, the Netherlands" data-lightbox="" data-show-caption="false" href="../media/travel/netherland_me.jpg"><img alt="Chenglin Pua with a bicycle beside a canal in Amsterdam, the Netherlands" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/netherland_me.jpg.webp" srcset="../assets/previews/travel/netherland_me.jpg.webp 720w, ../media/travel/netherland_me.jpg 1920w" width="1920"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: italy-milan-venice-verona-rome -->
+    <section class="album" id="italy-milan-venice-verona-rome">
+      <h2>Italy Milan, Venice, Verona, Rome</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Pine trees and a riverside promenade near an old stone bridge in Italy" data-lightbox="" data-show-caption="false" href="../media/travel/italy_long.jpg"><img alt="Pine trees and a riverside promenade near an old stone bridge in Italy" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/italy_long.jpg.webp" srcset="../assets/previews/travel/italy_long.jpg.webp 960w, ../media/travel/italy_long.jpg 2560w" width="2560"/></a>
+      </figure>
+      <p>Photos from my trip to Italy, during July 2023, two week business trip.</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Statue of an armoured knight with a plumed helmet against a blue sky, Verona, Italy" data-lightbox="" data-show-caption="false" href="../media/travel/verona.jpg"><img alt="Statue of an armoured knight with a plumed helmet against a blue sky, Verona, Italy" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/verona.jpg.webp" srcset="../assets/previews/travel/verona.jpg.webp 720w, ../media/travel/verona.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua in sunglasses sitting by a canal lined with colourful buildings in Italy" data-lightbox="" data-show-caption="false" href="../media/travel/italy_me.jpg"><img alt="Chenglin Pua in sunglasses sitting by a canal lined with colourful buildings in Italy" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/italy_me.jpg.webp" srcset="../assets/previews/travel/italy_me.jpg.webp 720w, ../media/travel/italy_me.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Coffered concrete dome and oculus of the Pantheon, Rome, Italy" data-lightbox="" data-show-caption="false" href="../media/travel/italy_pentagon.jpg"><img alt="Coffered concrete dome and oculus of the Pantheon, Rome, Italy" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/italy_pentagon.jpg.webp" srcset="../assets/previews/travel/italy_pentagon.jpg.webp 720w, ../media/travel/italy_pentagon.jpg 1920w" width="1920"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: china-xian-luoyang -->
+    <section class="album" id="china-xian-luoyang">
+      <h2>China Xian, Luoyang</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Rows of Terracotta Army warriors in the excavation pit, Xi’an, China" data-lightbox="" data-show-caption="false" href="../media/travel/xian_long.jpg"><img alt="Rows of Terracotta Army warriors in the excavation pit, Xi’an, China" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/xian_long.jpg.webp" srcset="../assets/previews/travel/xian_long.jpg.webp 960w, ../media/travel/xian_long.jpg 2560w" width="2560"/></a>
+      </figure>
+      <p>Photos from my trip to China Xian, Luoyang, during December 2023. Didnt take much photo, unfortunately, I was sick during my travel.</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua in a red scarf standing in a stone gateway with two arches, China" data-lightbox="" data-show-caption="false" href="../media/travel/xian_1.jpg"><img alt="Chenglin Pua in a red scarf standing in a stone gateway with two arches, China" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/xian_1.jpg.webp" srcset="../assets/previews/travel/xian_1.jpg.webp 720w, ../media/travel/xian_1.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua at the red entrance gate of White Horse Temple, Luoyang, China" data-lightbox="" data-show-caption="false" href="../media/travel/xian_2.jpg"><img alt="Chenglin Pua at the red entrance gate of White Horse Temple, Luoyang, China" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/xian_2.jpg.webp" srcset="../assets/previews/travel/xian_2.jpg.webp 720w, ../media/travel/xian_2.jpg 1920w" width="1920"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: china-zhangjiajie -->
+    <section class="album" id="china-zhangjiajie">
+      <h2>China Zhangjiajie</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Misty valley of sandstone pillars under a clear blue sky, Zhangjiajie, Hunan, China" data-lightbox="" data-show-caption="false" href="../media/travel/zhangjiajie_long.jpg"><img alt="Misty valley of sandstone pillars under a clear blue sky, Zhangjiajie, Hunan, China" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/zhangjiajie_long.jpg.webp" srcset="../assets/previews/travel/zhangjiajie_long.jpg.webp 960w, ../media/travel/zhangjiajie_long.jpg 2560w" width="2560"/></a>
+      </figure>
+      <p>Photos from my trip to China Zhangjiajie, during December 2022 till January 2023.</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua at a railing above sandstone pillars and forested cliffs, Zhangjiajie, China" data-lightbox="" data-show-caption="false" href="../media/travel/zhangjiajie_1.jpg"><img alt="Chenglin Pua at a railing above sandstone pillars and forested cliffs, Zhangjiajie, China" decoding="async" height="1920" loading="lazy" sizes="240px" src="../assets/previews/travel/zhangjiajie_1.jpg.webp" srcset="../assets/previews/travel/zhangjiajie_1.jpg.webp 960w, ../media/travel/zhangjiajie_1.jpg 2560w" width="2560"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Backlit sandstone peaks above a rocky stream, Zhangjiajie, China" data-lightbox="" data-show-caption="false" href="../media/travel/zhangjiajie_2.jpg"><img alt="Backlit sandstone peaks above a rocky stream, Zhangjiajie, China" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/zhangjiajie_2.jpg.webp" srcset="../assets/previews/travel/zhangjiajie_2.jpg.webp 720w, ../media/travel/zhangjiajie_2.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Pagoda on a forested ridge above misty mountains, Zhangjiajie, China" data-lightbox="" data-show-caption="false" href="../media/travel/zhangjiajie_3.jpg"><img alt="Pagoda on a forested ridge above misty mountains, Zhangjiajie, China" decoding="async" height="1920" loading="lazy" sizes="240px" src="../assets/previews/travel/zhangjiajie_3.jpg.webp" srcset="../assets/previews/travel/zhangjiajie_3.jpg.webp 960w, ../media/travel/zhangjiajie_3.jpg 2560w" width="2560"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Sandstone pillars framed by a pine branch in hazy light, Zhangjiajie, China" data-lightbox="" data-show-caption="false" href="../media/travel/zhangjiajie_4.jpg"><img alt="Sandstone pillars framed by a pine branch in hazy light, Zhangjiajie, China" decoding="async" height="1920" loading="lazy" sizes="240px" src="../assets/previews/travel/zhangjiajie_4.jpg.webp" srcset="../assets/previews/travel/zhangjiajie_4.jpg.webp 960w, ../media/travel/zhangjiajie_4.jpg 2560w" width="2560"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Sunlit sandstone pillars rising above green forest, Zhangjiajie, China" data-lightbox="" data-show-caption="false" href="../media/travel/zhangjiajie_5.jpg"><img alt="Sunlit sandstone pillars rising above green forest, Zhangjiajie, China" decoding="async" height="1920" loading="lazy" sizes="240px" src="../assets/previews/travel/zhangjiajie_5.jpg.webp" srcset="../assets/previews/travel/zhangjiajie_5.jpg.webp 960w, ../media/travel/zhangjiajie_5.jpg 2560w" width="2560"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: china-yunnan -->
+    <section class="album" id="china-yunnan">
+      <h2>China Yunnan</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Grey limestone pinnacles under white clouds in the Stone Forest, Yunnan, China" data-lightbox="" data-show-caption="false" href="../media/travel/yn_1.jpg"><img alt="Grey limestone pinnacles under white clouds in the Stone Forest, Yunnan, China" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/yn_1.jpg.webp" srcset="../assets/previews/travel/yn_1.jpg.webp 960w, ../media/travel/yn_1.jpg 2560w" width="2560"/></a>
+      </figure>
+      <p>Photos from my trip to China, Yunnan province, during December 2023.</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Stone Forest karst landscape of jagged limestone with autumn trees, Yunnan, China" data-lightbox="" data-show-caption="false" href="../media/travel/yn_2.jpg"><img alt="Stone Forest karst landscape of jagged limestone with autumn trees, Yunnan, China" decoding="async" height="1920" loading="lazy" sizes="240px" src="../assets/previews/travel/yn_2.jpg.webp" srcset="../assets/previews/travel/yn_2.jpg.webp 960w, ../media/travel/yn_2.jpg 2560w" width="2560"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: uk-london -->
+    <section class="album" id="uk-london">
+      <h2>UK London</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Stonehenge standing stones on grassland under a blue sky, England, UK" data-lightbox="" data-show-caption="false" href="../media/travel/uk_stone_long.jpg"><img alt="Stonehenge standing stones on grassland under a blue sky, England, UK" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/uk_stone_long.jpg.webp" srcset="../assets/previews/travel/uk_stone_long.jpg.webp 960w, ../media/travel/uk_stone_long.jpg 2560w" width="2560"/></a>
+      </figure>
+      <p>Photos from my trip to London , UK, during July 2022, one week business trip.</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Big Ben clock tower and street lamp against a deep blue sky, London, UK" data-lightbox="" data-show-caption="false" href="../media/travel/uk_big_ben.jpg"><img alt="Big Ben clock tower and street lamp against a deep blue sky, London, UK" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/uk_big_ben.jpg.webp" srcset="../assets/previews/travel/uk_big_ben.jpg.webp 720w, ../media/travel/uk_big_ben.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua making a peace sign inside an observation capsule high above London, UK" data-lightbox="" data-show-caption="false" href="../media/travel/uk_me.jpg"><img alt="Chenglin Pua making a peace sign inside an observation capsule high above London, UK" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/uk_me.jpg.webp" srcset="../assets/previews/travel/uk_me.jpg.webp 720w, ../media/travel/uk_me.jpg 1920w" width="1920"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: germany-frankfurt-aachen -->
+    <section class="album" id="germany-frankfurt-aachen">
+      <h2>Germany Frankfurt, Aachen</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Stonehenge standing stones on grassland under a blue sky, England, UK (also shown in the Germany album)" data-lightbox="" data-show-caption="false" href="../media/travel/uk_stone_long.jpg"><img alt="Stonehenge standing stones on grassland under a blue sky, England, UK (also shown in the Germany album)" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/uk_stone_long.jpg.webp" srcset="../assets/previews/travel/uk_stone_long.jpg.webp 960w, ../media/travel/uk_stone_long.jpg 2560w" width="2560"/></a>
+      </figure>
+      <p>Photos from my trip to China Zhangjiajie, during January 2020 (fortunately, before lockdown), and it was my first time to Europe!.</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Big Ben clock tower and street lamp against a deep blue sky, London, UK (also shown in the Germany album)" data-lightbox="" data-show-caption="false" href="../media/travel/uk_big_ben.jpg"><img alt="Big Ben clock tower and street lamp against a deep blue sky, London, UK (also shown in the Germany album)" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/uk_big_ben.jpg.webp" srcset="../assets/previews/travel/uk_big_ben.jpg.webp 720w, ../media/travel/uk_big_ben.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua making a peace sign inside an observation capsule high above London, UK (also shown in the Germany album)" data-lightbox="" data-show-caption="false" href="../media/travel/uk_me.jpg"><img alt="Chenglin Pua making a peace sign inside an observation capsule high above London, UK (also shown in the Germany album)" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/uk_me.jpg.webp" srcset="../assets/previews/travel/uk_me.jpg.webp 720w, ../media/travel/uk_me.jpg 1920w" width="1920"/></a>
+        </figure>
+      </div>
+    </section>
+    <!-- SECTION: china-chaozhou -->
+    <section class="album" id="china-chaozhou">
+      <h2>China Chaozhou</h2>
+      <figure class="album-lead">
+        <a aria-label="Open Red-columned traditional hall entrance with a tiled roof, Chaozhou, Guangdong, China" data-lightbox="" data-show-caption="false" href="../media/travel/chaozhou_long.jpg"><img alt="Red-columned traditional hall entrance with a tiled roof, Chaozhou, Guangdong, China" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) calc(100vw - 2.5rem), (max-width: 1000px) calc(100vw - 3rem), (max-width: 1260px) calc(100vw - 5rem), 1180px" src="../assets/previews/travel/chaozhou_long.jpg.webp" srcset="../assets/previews/travel/chaozhou_long.jpg.webp 960w, ../media/travel/chaozhou_long.jpg 2560w" width="2560"/></a>
+      </figure>
+      <p>Photos from my trip to China Chaozhou, during March 2025.</p>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <a aria-label="Open Giant banyan tree with tangled aerial roots, Chaozhou, Guangdong, China" data-lightbox="" data-show-caption="false" href="../media/travel/chaozhou_1.jpg"><img alt="Giant banyan tree with tangled aerial roots, Chaozhou, Guangdong, China" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/chaozhou_1.jpg.webp" srcset="../assets/previews/travel/chaozhou_1.jpg.webp 720w, ../media/travel/chaozhou_1.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Opulent European-style sitting room with gilded furniture and an oil painting, Chaozhou, China" data-lightbox="" data-show-caption="false" href="../media/travel/chaozhou_2.jpg"><img alt="Opulent European-style sitting room with gilded furniture and an oil painting, Chaozhou, China" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/chaozhou_2.jpg.webp" srcset="../assets/previews/travel/chaozhou_2.jpg.webp 720w, ../media/travel/chaozhou_2.jpg 1920w" width="1920"/></a>
+        </figure>
+        <figure class="photo-card">
+          <a aria-label="Open Chenglin Pua seated beneath a painted tiger screen in a traditional hall, Chaozhou, China" data-lightbox="" data-show-caption="false" href="../media/travel/chaozhou_3.jpg"><img alt="Chenglin Pua seated beneath a painted tiger screen in a traditional hall, Chaozhou, China" decoding="async" height="2560" loading="lazy" sizes="240px" src="../assets/previews/travel/chaozhou_3.jpg.webp" srcset="../assets/previews/travel/chaozhou_3.jpg.webp 720w, ../media/travel/chaozhou_3.jpg 1920w" width="1920"/></a>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand" href="../">Chenglin Pua</a>
+        <p>Exploring the world, from atoms to landscapes.</p>
+        <p>© <span data-year="">2026</span> Chenglin Pua</p>
+      </div>
+      <div class="footer-links">
+        <a class="text-link" href="https://www.researchgate.net/profile/Pua-Chenglin/" rel="noopener noreferrer" target="_blank">ResearchGate</a>
+        <a class="text-link" href="https://scholar.google.com/citations?user=OSv_Bm4AAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Google Scholar</a>
+        <a class="text-link" href="https://www.youtube.com/@AtomiMuseum/" rel="noopener noreferrer" target="_blank">YouTube</a>
+        <a class="text-link" href="https://space.bilibili.com/3493105227533275/" rel="noopener noreferrer" target="_blank">BiliBili</a>
+        <a class="text-link" href="https://www.linkedin.com/in/leonard-pua-cheng-lin-38139418b/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+        <a class="text-link" href="https://github.com/puachenglin" rel="noopener noreferrer" target="_blank">GitHub</a>
+        <a class="text-link" href="https://github.com/puachenglin/chenglinpua" rel="noopener noreferrer" target="_blank">Website source</a>
+      </div>
+    </div>
+  </footer>
+  <dialog aria-label="Image viewer" class="lightbox">
+    <div class="lightbox-toolbar">
+      <a data-original="" rel="noopener" target="_blank">Open original</a>
+      <button aria-label="Close image viewer" data-close="" type="button">Close</button>
+    </div>
+    <img alt=""/>
+    <p data-caption=""></p>
+  </dialog>
 </body>
 </html>

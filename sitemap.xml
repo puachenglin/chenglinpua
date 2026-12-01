@@ -1,110 +1,121 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://puachenglin.github.io/chenglinpua/</loc>
-    <lastmod>2026-06-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/travel/me.jpeg</image:loc>
-      <image:title>Chenglin Pua portrait</image:title>
-    </image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/japan1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/jiuzhaigou_long.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_8.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/me.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/research/solar_square.png</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/research/hea_h.png</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/research/diamond_long.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://puachenglin.github.io/chenglinpua/research/</loc>
-    <lastmod>2026-06-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/research/diamond_long.png</image:loc>
-      <image:title>Diamond lattice ptychography by Chenglin Pua</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/research/solar_flare_track.jpg</image:loc>
-      <image:title>Solar flare tracks in lunar samples</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/research/hea_long.png</image:loc>
-      <image:title>Hydrogen atom imaging with multi-slice electron ptychography</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/research/offshore_long.jpg</image:loc>
-      <image:title>Hydrogen combustion and offshore launch platform safety</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://puachenglin.github.io/chenglinpua/articles/</loc>
-    <lastmod>2026-06-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/travel/paris_me.jpg</image:loc>
-      <image:title>Chenglin Pua conference travel portrait</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://puachenglin.github.io/chenglinpua/gallery/</loc>
-    <lastmod>2026-06-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/tno_1.png</image:loc>
-      <image:title>Atomic-resolution TNO microscopy image</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/poly_si.jpg</image:loc>
-      <image:title>Polycrystalline silicon atomic visualization</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/atomic_edx.png</image:loc>
-      <image:title>Atomic EDX elemental map</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/adf.jpg</image:loc>
-      <image:title>ADF STEM microscopy image</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/abf.png</image:loc>
-      <image:title>ABF STEM microscopy image</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/tno_diff.png</image:loc>
-      <image:title>TNO diffraction and contrast image</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/atomic_edx_1.png</image:loc>
-      <image:title>Atomic elemental mapping image</image:title>
-    </image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/research/solar_flare_track.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/research/solar_maadf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/research/solar_haadf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/research/hea_long.png</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/research/diamond_long.png</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/research/offshore_long.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://puachenglin.github.io/chenglinpua/personal/</loc>
-    <lastmod>2026-06-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/travel/japan1.jpg</image:loc>
-      <image:title>Chenglin Pua Japan travel photo</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/travel/silicon_long.jpeg</image:loc>
-      <image:title>Chenglin Pua Silicon Valley travel photo</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_8.jpeg</image:loc>
-      <image:title>Kota Kinabalu Sabah Malaysia travel photo</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/travel/jiuzhaigou_long.jpg</image:loc>
-      <image:title>Jiuzhaigou China landscape photo</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/travel/me.jpeg</image:loc>
-      <image:title>Chenglin Pua portrait and travel photo</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://puachenglin.github.io/chenglinpua/media/travel/yiheyuan.jpeg</image:loc>
-      <image:title>Summer Palace Beijing travel photo by Chenglin Pua</image:title>
-    </image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/japan1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/jay_chou.png</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/tokyo_japan.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/silicon_long.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/silicon_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/silicon_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_8.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_1.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_2.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_3.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_4.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_5.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_6.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_7.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_9.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_10.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_11.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/jiuzhaigou_long.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/jzg_me.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/jzg_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/jzg_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/jzg_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/jzg_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/datong_long.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/datong_me1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/datong_me2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/spain_long.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/paris_me.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/netherland_me.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/italy_long.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/verona.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/italy_me.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/italy_pentagon.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/xian_long.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/xian_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/xian_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_long.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/zhangjiajie_5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/yn_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/yn_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/uk_stone_long.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/uk_big_ben.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/uk_me.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/chaozhou_long.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/chaozhou_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/chaozhou_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/chaozhou_3.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://puachenglin.github.io/chenglinpua/gallery/</loc>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/tno_1.png</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/tno_diff.png</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/poly_si.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/atomic_edx.png</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/atomic_edx_1.png</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/adf.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/abf.png</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/research/diamond_long.png</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/yiheyuan.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/me.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/th_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/th_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/th_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/th_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/th_5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/th_6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/th_7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/th_8.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/th_9.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/th_10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/th_11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/bj_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/bj_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/bj_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/bj_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/bj_5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/st_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/jz_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/jz_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/jz_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/jp_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/jp_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/jp_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/jp_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/cd_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/cd_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/cd_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/gallery/cd_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://puachenglin.github.io/chenglinpua/media/travel/sabah_8.jpeg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://puachenglin.github.io/chenglinpua/articles/</loc>
   </url>
 </urlset>
